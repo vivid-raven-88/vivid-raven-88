@@ -1,6 +1,6 @@
 # Vivid Raven
 
-Security researcher and builder. Bug bounty, AI agent security, and machine learning.
+Security researcher, Builder, Bug bounty, AI agent security, and Machine learning.
 
 ## Certificates
 
