@@ -27,6 +27,13 @@ Account: [karyawanai](https://www.kaggle.com/karyawanai)
 | Computer Vision | https://www.kaggle.com/learn/certification/karyawanai/computer-vision |
 | Time Series | https://www.kaggle.com/learn/certification/karyawanai/time-series |
 | Machine Learning Explainability | https://www.kaggle.com/learn/certification/karyawanai/machine-learning-explainability |
+| Intro to AI Ethics | https://www.kaggle.com/learn/certification/karyawanai/intro-to-ai-ethics |
+| Data Cleaning | https://www.kaggle.com/learn/certification/karyawanai/data-cleaning |
+| Intro to SQL | https://www.kaggle.com/learn/certification/karyawanai/intro-to-sql |
+| Advanced SQL | https://www.kaggle.com/learn/certification/karyawanai/advanced-sql |
+| Geospatial Analysis | https://www.kaggle.com/learn/certification/karyawanai/geospatial-analysis |
+| Intro to Programming | https://www.kaggle.com/learn/certification/karyawanai/intro-to-programming |
+| Intro to Game AI and Reinforcement Learning | https://www.kaggle.com/learn/certification/karyawanai/intro-to-game-ai-and-reinforcement-learning |
 
 <p>
   <img src="certificates/01-python.png" width="32%" alt="Kaggle Python certificate">
@@ -46,3 +53,7 @@ Account: [karyawanai](https://www.kaggle.com/karyawanai)
 <p>
   <img src="certificates/10-machine-learning-explainability.png" width="32%" alt="Kaggle Machine Learning Explainability certificate">
 </p>
+
+### Hugging Face
+
+- **AI Agents Course — Unit 1 Fundamentals** — 24 December 2026, final quiz score 90%
