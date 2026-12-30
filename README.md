@@ -4,6 +4,18 @@ Security researcher, Builder, Bug bounty, AI agent security, and Machine learnin
 
 ## Certificates
 
+24 certificates.
+
+### AI Security University
+
+| Certificate | Verify |
+|---|---|
+| Introduction to AI Security | https://aisec.university/verify/a957231c-cf84-45fb-8a2a-a7b5624486a7 |
+| AI Security for Everyone | https://aisec.university/verify/b9c9a6a9-4a9e-40ff-b7d8-9d4a7efbbbe2 |
+| MCP Security Fundamentals | https://aisec.university/verify/d4c521dd-e572-454c-97da-2dfa412a1e12 |
+| Managing Your Agentic Employees | https://aisec.university/verify/204b0436-f211-484b-b822-0ec2cd55fbd2 |
+| Zero Touch API Governance | https://aisec.university/verify/97918e91-991e-4a4c-a75e-23168c4c44de |
+
 ### appsec.training
 
 - **Securing Agentic Systems** — 11 December 2026, score 97% (67/69)
