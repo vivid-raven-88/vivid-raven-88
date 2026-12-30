@@ -1,6 +1,6 @@
 # Vivid Raven
 
-Security researcher focused on bug bounty, application security, and AI agent security. I study how systems fail, build practical security tools, and document what I learn.
+Independent security researcher.
 
 ## Certificates
 
