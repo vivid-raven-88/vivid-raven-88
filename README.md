@@ -1,8 +1,6 @@
 # Vivid Raven
 
-
 ## Certificates
-
 
 ### AI Security University
 
